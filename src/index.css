@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Imbue", serif;
+  --text-headline: 16rem;
+    --align-headline: center;
+
+    --color-brand-background: #f8f5f2;
+    --color-brand-surface: #f3eee9;
+    --color-brand-border: #e7e0d8;
+    --color-brand-primary: #2d2a26;
+    --color-brand-secondary: #b0a8a0;
+    --color-brand-accent: #ac8f6e;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
